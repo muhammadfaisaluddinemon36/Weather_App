@@ -10,4 +10,4 @@ Home Screen
  History Screen:
 
  
- <img width="209" height="426" alt="Screenshot 2025-10-31 at 4 01 22 PM" src="https://github.com/user-attachments/assets/1f1f9119-7a3f-495b-a031-5f95d15b493e" />
+ <img width="500" height="1000" alt="Screenshot 2025-10-31 at 4 01 22 PM" src="https://github.com/user-attachments/assets/1f1f9119-7a3f-495b-a031-5f95d15b493e" />
