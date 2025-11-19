@@ -3,14 +3,11 @@
 A new Flutter project.
 
 ## Getting Started
+Home Screen
 
-This project is a starting point for a Flutter application.
+<img width="500" height="1000" alt="Screenshot 2025-10-31 at 4 01 12 PM" src="https://github.com/user-attachments/assets/f622ac32-ffd1-4c66-9fa0-7898a7a95a0a" />
+ 
+ History Screen:
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+ 
+ <img width="209" height="426" alt="Screenshot 2025-10-31 at 4 01 22 PM" src="https://github.com/user-attachments/assets/1f1f9119-7a3f-495b-a031-5f95d15b493e" />
